@@ -3,44 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Personal Gallery</title>
+    <title>Tristan Jan G. Dela Cruz | Technical VA &amp; AI-Assisted Builder</title>
+    <meta name="description" content="Technical VA &amp; AI-Assisted Builder. UI prototyping, app scaffolding, database prep and QA testing for busy developers, founders and agencies. Philippines (Remote / US Overlap), available ASAP.">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tristan Jan G. Dela Cruz | Technical VA &amp; AI-Assisted Builder">
+    <meta property="og:description" content="Fast, AI-assisted builder who understands the code. UI prototyping, app scaffolding, database prep and QA testing.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='78' font-size='80' font-family='serif' text-anchor='middle' fill='%238b0000'%3E絆%3C/text%3E%3C/svg%3E">
+
+    <!-- Lets CSS hide scroll-reveal elements only when JavaScript is running -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+JP:wght@200;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Noto+Serif+JP:wght@200;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <nav class="top-nav">
+    <nav class="top-nav" id="top-nav" aria-label="Main navigation">
         <div class="nav-container">
-            <span class="mark">絆</span>
-            <div class="nav-links">
+            <a href="#profile" class="mark" aria-label="Back to top">絆</a>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
                 <a href="#profile">Home</a>
                 <a href="#about">About</a>
-                <a href="#skills">Craft</a>
-                <a href="#inspiration">Vision</a>
+                <a href="#services">Services</a>
+                <a href="#builds">Builds</a>
+                <a href="#contact">Contact</a>
             </div>
         </div>
+        <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
     </nav>
 
     <header id="profile" class="scene hero">
         <div class="hero-content">
             <div class="profile-area">
-                <img src="profile.jpg" alt="Profile Image" class="profile-img">
+                <div class="photo-frame">
+                    <div class="photo">
+                        <img src="profile.jpg" alt="Portrait of Tristan Jan G. Dela Cruz" class="profile-img" width="220" height="220">
+                    </div>
+                </div>
                 <div class="red-line"></div>
             </div>
-            
+
             <div class="hero-text">
-                <span class="rank"> ASPIRING IT PROFESSIONAL — 2026</span>
+                <span class="rank"><span class="status-dot" aria-hidden="true"></span>TECHNICAL VA &amp; AI-ASSISTED BUILDER — AVAILABLE FOR WORK</span>
                 <h1 class="name">DELA CRUZ <span class="accent-text">TRISTAN JAN G.</span></h1>
-                <p class="subtitle">Software Developer</p>
+                <p class="subtitle">Developer Assistant • UI Prototyping • AI-Accelerated Workflows</p>
                 <div class="hero-action">
-                    <a href="#about" class="btn-primary">View Inventory</a>
+                    <a href="#services" class="btn-primary">What I Can Build</a>
+                    <a href="mailto:delacruztristanjan09@gmail.com" class="btn-link">Hire Me / Contact</a>
                 </div>
             </div>
         </div>
     </header>
 
     <main>
+        <!-- 01 — ABOUT -->
         <section id="about" class="scene section">
             <div class="container">
                 <div class="line-separator"></div>
@@ -50,86 +75,140 @@
                         <h2>About Me</h2>
                     </div>
                     <div class="content-text">
-                        <p>"I am a First-year IT student currently in the apprenticeship phase of my journey. I approach software development as a digital artisan understanding that a stable system is built one precise line at a time</p>
-                        <p>My work is defined by a commitment to structured logic, ensuring that every function serves a purpose and every interface feels intuitive.</p>
-                        <p>While my toolkit is still expanding, my commitment is to tempered logic and purposeful design. I focus on the essentials, ensuring that every function serves a purpose and every interface feels intuitive."</p>
-                    </div>
+                        <p class="lead reveal">I'm a second-year BSIT student and a fast, AI-assisted builder. I take the repetitive, time-consuming development work off busy engineers' and founders' plates, so your hours go to the decisions only you can make.</p>
+                        <p class="reveal">Unlike non-technical VAs who blindly copy-paste AI code, I understand programming fundamentals, UI structure, and relational databases. That means I can prompt precisely, read what the AI wrote, test it, and debug it cleanly, then deliver a working draft fast instead of a mystery you have to untangle.</p>
+                        <ul class="workflow reveal" aria-label="How I work">
+                            <li>Prompt</li>
+                            <li>Read</li>
+                            <li>Test</li>
+                            <li>Debug</li>
+                            <li>Deliver</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="details" class="scene section">
+        <!-- 02 — SERVICES -->
+        <section id="services" class="scene section section-paper">
             <div class="container">
                 <div class="line-separator"></div>
                 <div class="grid-layout">
                     <div class="section-title">
                         <span class="num">02</span>
-                        <h2>Personal Details</h2>
+                        <h2>What I Can Take Off Your Plate</h2>
                     </div>
-                    <div class="details-grid">
-                        <div class="detail-box">
-                            <label>Location</label>
-                            <p>Philippines</p>
+                    <div class="services-wrap">
+                        <div class="facts reveal">
+                            <div class="fact">
+                                <span class="fact-label">Location</span>
+                                <p>Philippines (Remote / US Overlap)</p>
+                            </div>
+                            <div class="fact">
+                                <span class="fact-label">Availability</span>
+                                <p>Available ASAP</p>
+                            </div>
+                            <div class="fact fact-wide">
+                                <span class="fact-label">Contact</span>
+                                <p><a href="mailto:delacruztristanjan09@gmail.com">delacruztristanjan09@gmail.com</a></p>
+                            </div>
                         </div>
-                        <div class="detail-box">
-                            <label>Focus</label>
-                            <p>Software Dev/Studying</p>
-                        </div>
-                        <div class="detail-box">
-                            <label>Age</label>
-                            <p>20</p>
-                        </div>
-                        <div class="detail-box">
-                            <label>Contact</label>
-                            <p>delacruztristanjan09@gmail.com</p>
+
+                        <div class="cards" data-stagger>
+                            <article class="card reveal">
+                                <h3>UI &amp; Front-End Prototyping</h3>
+                                <p>Clean, responsive HTML/CSS interfaces and Figma-to-code drafts.</p>
+                            </article>
+                            <article class="card reveal">
+                                <h3>AI-Assisted App &amp; Tool Scaffolding</h3>
+                                <p>Rapid MVPs, internal dashboards, and C# / Python forms built with modern AI workflows.</p>
+                            </article>
+                            <article class="card reveal">
+                                <h3>Database &amp; Backend Prep</h3>
+                                <p>MySQL / MariaDB table setup, data cleanup, and basic CRUD queries.</p>
+                            </article>
+                            <article class="card reveal">
+                                <h3>QA Testing &amp; Bug Documentation</h3>
+                                <p>Thorough manual testing, bug reproduction, clear step-by-step reports, and verification.</p>
+                            </article>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="skills" class="scene section">
+        <!-- 03 — BUILDS & STACK -->
+        <section id="builds" class="scene section">
             <div class="container">
                 <div class="line-separator"></div>
                 <div class="grid-layout">
                     <div class="section-title">
                         <span class="num">03</span>
-                        <h2>Skills & Craft</h2>
+                        <h2>Featured Builds &amp; Tech Stack</h2>
                     </div>
-                    <div class="skills-list">
-                        <div class="skill-row">
-                            <div class="skill-name">Python (Tkinter)</div>
-                            <div class="skill-bar"><div class="fill" style="width: 90%;"></div></div>
+                    <div class="builds-wrap">
+                        <h3 class="sub-label reveal">Selected Builds</h3>
+                        <div class="builds-grid" data-stagger>
+                            <article class="build-card reveal">
+                                <span class="build-type">Web UI &amp; Figma Prototype</span>
+                                <h4>Barangay Information Management System</h4>
+                                <p>Clean civic dashboard and resident registration workflow.</p>
+                            </article>
+                            <article class="build-card reveal">
+                                <span class="build-type">C# WinForms + MySQL/MariaDB</span>
+                                <h4>Desktop Phonebook &amp; CRUD Manager</h4>
+                                <p>Database-backed record management app.</p>
+                            </article>
+                            <article class="build-card reveal">
+                                <span class="build-type">Python Tkinter</span>
+                                <h4>Front-Desk Reservation Interface</h4>
+                                <p>Desktop booking and room management UI.</p>
+                            </article>
                         </div>
-                        <div class="skill-row">
-                            <div class="skill-name">Java(Basics)</div>
-                            <div class="skill-bar"><div class="fill" style="width: 95%;"></div></div>
-                        </div>
-                        <div class="skill-row">
-                            <div class="skill-name">HTML5 / CSS3</div>
-                            <div class="skill-bar"><div class="fill" style="width: 85%;"></div></div>
-                        </div>
-                        <div class="skill-row">
-                            <div class="skill-name">C++(Basics)</div>
-                            <div class="skill-bar"><div class="fill" style="width: 80%;"></div></div>
+
+                        <div class="stack-block">
+                            <h3 class="sub-label reveal">Core Stack</h3>
+                            <ul class="pills" data-stagger>
+                                <li class="pill reveal">HTML5 / CSS3</li>
+                                <li class="pill reveal">C# (.NET)</li>
+                                <li class="pill reveal">Python</li>
+                                <li class="pill reveal">MySQL / MariaDB</li>
+                                <li class="pill reveal">Figma</li>
+                                <li class="pill reveal">Git / GitHub</li>
+                                <li class="pill reveal">Cursor / AI Workflows</li>
+                            </ul>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="inspiration" class="scene section">
+        <!-- 04 — WORK ETHIC & CONTACT -->
+        <section id="contact" class="scene section">
             <div class="container">
                 <div class="line-separator"></div>
-                <div class="inspiration-wrap">
+                <div class="ethic-wrap">
                     <div class="section-title center">
                         <span class="num">04</span>
-                        <h2>Inspiration</h2>
+                        <h2>Work Ethic</h2>
                     </div>
                     <div class="quote-area">
-                        <blockquote>"Mastery is not a destination, but a constant state of refinement."</blockquote>
-                        <p>I find inspiration in the concept of 'order and chaos.' In a world of digital noise, I strive to build software that acts as a quiet, efficient foundation for stability. My drive comes from the desire to perfect the logic behind the screen, much like a blade is tempered for strength and clarity.</p>
+                        <blockquote class="reveal">"Mastery is not a destination, but a constant state of refinement."</blockquote>
+                        <p class="reveal">I work in small, verified steps: understand the task, build a fast first draft with AI, then read, test, and fix it before it ever reaches you. Expect clear updates, honest estimates, and code I can actually explain. In a noisy backlog, I aim to be the quiet, dependable pair of hands.</p>
+                    </div>
+
+                    <div class="cta reveal">
+                        <h3>Got a backlog? Start small.</h3>
+                        <p>Send me a small trial task, a UI tweak, or a bug list. It's the fastest way to see how I work.</p>
+                        <a href="mailto:delacruztristanjan09@gmail.com" class="cta-email">delacruztristanjan09@gmail.com</a>
+                        <div class="cta-actions">
+                            <button type="button" class="btn-primary" id="copy-email" data-email="delacruztristanjan09@gmail.com">
+                                <span class="copy-label">Copy Email</span>
+                            </button>
+                            <!-- Replace the href below with your GitHub profile URL -->
+                            <a href="https://github.com/" class="btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                        <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
                     </div>
                 </div>
             </div>
@@ -137,8 +216,149 @@
     </main>
 
     <footer class="footer">
-        <p>&copy; 2026 Tristan Jan G. Dela Cruz | BSIT-1B</p>
+        <p>&copy; 2026 Tristan Jan G. Dela Cruz | Technical VA &amp; AI-Assisted Builder</p>
     </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        var nav = document.getElementById('top-nav');
+        var toggle = document.getElementById('nav-toggle');
+        var navLinks = document.querySelectorAll('.nav-links a');
+
+        /* ---------- Mobile menu ---------- */
+        function setMenu(open) {
+            nav.classList.toggle('nav-open', open);
+            toggle.setAttribute('aria-expanded', String(open));
+            toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        }
+
+        toggle.addEventListener('click', function () {
+            setMenu(!nav.classList.contains('nav-open'));
+        });
+
+        navLinks.forEach(function (link) {
+            link.addEventListener('click', function () { setMenu(false); });
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') setMenu(false);
+        });
+
+        document.addEventListener('click', function (e) {
+            if (!nav.contains(e.target)) setMenu(false);
+        });
+
+        window.addEventListener('resize', function () {
+            if (window.innerWidth > 900) setMenu(false);
+        });
+
+        /* ---------- Scroll progress bar ---------- */
+        var bar = document.getElementById('scroll-progress');
+        var ticking = false;
+
+        function updateProgress() {
+            var max = document.documentElement.scrollHeight - window.innerHeight;
+            var ratio = max > 0 ? Math.min(window.scrollY / max, 1) : 0;
+            bar.style.transform = 'scaleX(' + ratio + ')';
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', function () {
+            if (!ticking) {
+                ticking = true;
+                window.requestAnimationFrame(updateProgress);
+            }
+        }, { passive: true });
+        updateProgress();
+
+        /* ---------- Scroll reveal ---------- */
+        document.querySelectorAll('[data-stagger]').forEach(function (group) {
+            Array.prototype.forEach.call(group.children, function (child, i) {
+                child.style.setProperty('--i', i);
+            });
+        });
+
+        var revealEls = document.querySelectorAll('.reveal');
+
+        if ('IntersectionObserver' in window) {
+            var revealObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in-view');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+
+            revealEls.forEach(function (el) { revealObserver.observe(el); });
+        } else {
+            revealEls.forEach(function (el) { el.classList.add('in-view'); });
+        }
+
+        /* ---------- Highlight current section in the nav ---------- */
+        if ('IntersectionObserver' in window) {
+            var spyObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) return;
+                    navLinks.forEach(function (link) {
+                        var match = link.getAttribute('href') === '#' + entry.target.id;
+                        link.classList.toggle('active', match);
+                        if (match) link.setAttribute('aria-current', 'true');
+                        else link.removeAttribute('aria-current');
+                    });
+                });
+            }, { rootMargin: '-40% 0px -55% 0px' });
+
+            document.querySelectorAll('#profile, #about, #services, #builds, #contact')
+                .forEach(function (section) { spyObserver.observe(section); });
+        }
+
+        /* ---------- One-click copy email ---------- */
+        var copyBtn = document.getElementById('copy-email');
+        var copyLabel = copyBtn.querySelector('.copy-label');
+        var copyStatus = document.getElementById('copy-status');
+        var copyTimer;
+
+        function fallbackCopy(text) {
+            var area = document.createElement('textarea');
+            area.value = text;
+            area.setAttribute('readonly', '');
+            area.style.position = 'fixed';
+            area.style.opacity = '0';
+            document.body.appendChild(area);
+            area.select();
+            var ok = false;
+            try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+            document.body.removeChild(area);
+            return ok;
+        }
+
+        function showCopyResult(ok) {
+            copyLabel.textContent = ok ? 'Copied ✓' : 'Press Ctrl/Cmd + C';
+            copyStatus.textContent = ok ? 'Email address copied to clipboard' : 'Copy failed';
+            copyBtn.classList.toggle('is-copied', ok);
+            clearTimeout(copyTimer);
+            copyTimer = setTimeout(function () {
+                copyLabel.textContent = 'Copy Email';
+                copyStatus.textContent = '';
+                copyBtn.classList.remove('is-copied');
+            }, 2200);
+        }
+
+        copyBtn.addEventListener('click', function () {
+            var email = copyBtn.getAttribute('data-email');
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(email)
+                    .then(function () { showCopyResult(true); })
+                    .catch(function () { showCopyResult(fallbackCopy(email)); });
+            } else {
+                showCopyResult(fallbackCopy(email));
+            }
+        });
+    })();
+    </script>
 
 </body>
 </html>
